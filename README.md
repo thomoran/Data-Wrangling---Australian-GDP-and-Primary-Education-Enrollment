@@ -1,7 +1,7 @@
 # Data-Wrangling---Australian-GDP-and-Primary-Education-Enrollment
 
 Combine primary education data with the messy GDP data from the link provided below:
-GDP per capita data: https://www.kaggle.com/datasets/gradymoran/gdp-per-capita-messy 
+https://www.kaggle.com/datasets/gradymoran/gdp-per-capita-messy 
 
 # Australia GDP and Primary Education Enrollment – Data Wrangling Project
 
@@ -65,7 +65,8 @@ The repository includes the project deliverables:
 - **Education_gdp.csv:** Cleaned dataset containing Australia's primary education enrollment and GDP per capita from 2001–2020.
 - **SQLite Database:** Database containing the finalized dataset in a SQL table.
 - **data_description.json:** Documentation describing the dataset columns, data types, and definitions.
-- **Final report.docx:** Paper discussing the purpose of the project, challenges, and overall findings. 
+- **Final report.docx:** Paper discussing the purpose of the project, challenges, and overall findings.
+- **API_SE.PRM.ENRL_DS2_en_csv_v2_4538564-1.zip:** Uncleaned primary education enrollment data. Combine with GDP data provided in the Kaggle link at the top. 
 
 ## Skills Demonstrated
 
